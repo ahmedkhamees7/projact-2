@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <link rel="stylesheet" href="all.js">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <meta charset=" UTF-8 ">
+    <meta name="viewport " content="width=device-width, initial-scale=1.0 ">
+    <title>Document</title>
+</head>
+
+
+
+<body class="bg-dark text-light">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary">
+        <div class="container">
+            <!-- Logo + Brand -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <i class="bi bi-bootstrap-fill fs-3 text-primary me-2"></i> Pricing example
+            </a>
+
+            <!-- Toggle button for mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+            <!-- Menu items -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Enterprise</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Support</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary ms-lg-3" href="#">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+    <div class="gradient-overlay"></div>
+
+    <main class="py-5 text-center">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Pricing</h1>
+            <p class="lead text-secondary mx-auto" style="max-width: 720px">
+                Quickly build an effective pricing table for your potential customers with this Bootstrap example. It’s built with default Bootstrap components and utilities with little customization.
+            </p>
+        </div>
+    </main>
+
+    <!-- Cards -->
+    <main class="pb-5">
+        <div class="container">
+            <div class="row g-4 align-items-stretch">
+                <!-- Free -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 pricing-card shadow-sm">
+                        <div class="card-body p-4">
+                            <h5 class="card-title text-secondary mb-3">Free</h5>
+                            <h2 class="display-6 fw-bold mb-0">$0<span class="fs-5 text-secondary">/mo</span></h2>
+                            <ul class="list-unstyled mt-4 mb-4 small text-secondary">
+                                <li>10 users included</li>
+                                <li>2 GB of storage</li>
+                                <li>Email support</li>
+                                <li>Help center access</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline-primary w-100">Sign up for free</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pro -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 pricing-card shadow-sm">
+                        <div class="card-body p-4">
+                            <h5 class="card-title text-secondary mb-3">Pro</h5>
+                            <h2 class="display-6 fw-bold mb-0">$15<span class="fs-5 text-secondary">/mo</span></h2>
+                            <ul class="list-unstyled mt-4 mb-4 small text-secondary">
+                                <li>20 users included</li>
+                                <li>10 GB of storage</li>
+                                <li>Priority email support</li>
+                                <li>Help center access</li>
+                            </ul>
+                            <a href="#" class="btn btn-primary w-100">Get started</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Enterprise (featured) -->
+                <div class="col-12 col-md-12 col-lg-4">
+                    <div class="card h-100 pricing-card featured shadow border-primary">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title text-secondary mb-0">Enterprise</h5>
+                                <span class="badge text-bg-primary rounded-pill">Most popular</span>
+                            </div>
+                            <h2 class="display-6 fw-bold mb-0">$29<span class="fs-5 text-secondary">/mo</span></h2>
+                            <ul class="list-unstyled mt-4 mb-4 small text-secondary">
+                                <li>30 users included</li>
+                                <li>15 GB of storage</li>
+                                <li>Phone and email support</li>
+                                <li>Help center access</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline-primary w-100">Contact us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Compare plans -->
+            <section class="mt-5">
+                <h3 class="fs-4 mb-3">Compare plans</h3>
+
+                <div class="table-responsive">
+                    <table class="table table-dark table-striped align-middle mb-0">
+                        <thead>
+                            <tr class="text-secondary">
+                                <th style="width: 35%"></th>
+                                <th class="text-center">Free</th>
+                                <th class="text-center">Pro</th>
+                                <th class="text-center">Enterprise</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Public</th>
+                                <td class="text-center"><i class="bi bi-check-lg"></i></td>
+                                <td class="text-center"><i class="bi bi-check-lg"></i></td>
+                                <td class="text-center"><i class="bi bi-check-lg"></i></td>
+                            </tr>
+                            <tr>
+                                <th>Private</th>
+                                <td class="text-center"></td>
+                                <td class="text-center"><i class="bi bi-check-lg"></i></td>
+                                <td class="text-center"><i class="bi bi-check-lg"></i></td>
+                            </tr>
+                            <tr>
+                                <th>Permissions</th>
+                                <td class="text-center"></td>
+                                <td class="text-center"><i class="bi bi-check-lg"></i></td>
+                                <td class="text-center"><i class="bi bi-check-lg"></i></td>
+                            </tr>
+                            <tr>
+                                <th>Sharing</th>
+                                <td class="text-center"><i class="bi bi-check-lg"></i></td>
+                                <td class="text-center"><i class="bi bi-check-lg"></i></td>
+                                <td class="text-center"><i class="bi bi-check-lg"></i></td>
+                            </tr>
+                            <tr>
+                                <th>Unlimited members</th>
+                                <td class="text-center"></td>
+                                <td class="text-center"><i class="bi bi-check-lg"></i></td>
+                                <td class="text-center"><i class="bi bi-check-lg"></i></td>
+                            </tr>
+                            <tr>
+                                <th>Extra security</th>
+                                <td class="text-center"></td>
+                                <td class="text-center"></td>
+                                <td class="text-center"><i class="bi bi-check-lg"></i></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="pt-5 small text-secondary">
+                <div class="row g-4">
+                    <div class="col-12 col-md">
+                        <p class="mb-0">© 2025 Company, Inc.</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h6 class="text-light">Features</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="link-secondary text-decoration-none">Cool stuff</a></li>
+                            <li><a href="#" class="link-secondary text-decoration-none">Random feature</a></li>
+                            <li><a href="#" class="link-secondary text-decoration-none">Team feature</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h6 class="text-light">Resources</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="link-secondary text-decoration-none">Resource</a></li>
+                            <li><a href="#" class="link-secondary text-decoration-none">Resource name</a></li>
+                            <li><a href="#" class="link-secondary text-decoration-none">Another resource</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h6 class="text-light">About</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="link-secondary text-decoration-none">Team</a></li>
+                            <li><a href="#" class="link-secondary text-decoration-none">Locations</a></li>
+                            <li><a href="#" class="link-secondary text-decoration-none">Privacy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.bundle.js">
+    </script>
+</body>
+
+</html>
